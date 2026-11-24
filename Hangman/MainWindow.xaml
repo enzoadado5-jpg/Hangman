@@ -1,0 +1,122 @@
+﻿<Window x:Class="Hangman.MainWindow" 
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" 
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" 
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+        xmlns:local="clr-namespace:Hangman" 
+        mc:Ignorable="d" 
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="1*"/>
+            <RowDefinition Height="6*"/>
+            <RowDefinition Height="2*"/>
+            <RowDefinition Height="2*"/>
+            <RowDefinition Height="2*"/>
+        </Grid.RowDefinitions>
+        <!--****************************************** Zone title ****************************************-->
+        <Grid Grid.Row="0">
+            <TextBlock Text="Pendu" HorizontalAlignment="Center" VerticalAlignment="Center" FontSize="24" FontWeight="Bold"/>
+        </Grid>
+        <!--****************************************** End of Zone title ****************************************-->
+        <!--*****************************************  Zone game  *****************************************-->
+        <Grid Grid.Row="1">
+            <!-- Game content goes here -->
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="4*"/>
+                <ColumnDefinition Width="6*"/>
+            </Grid.ColumnDefinitions>
+            <Image x:Name="imagependu" HorizontalAlignment="Center" Height="236" Width="90"
+                   VerticalAlignment="Top" Source="imagependu/1.png" Margin="0,-50,0,0"/>
+        </Grid>
+        <Grid Grid.Row="2">
+            <Grid  Grid.Row="2">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+                <Button Grid.Row="1" Grid.Column="0" Name="BTN_A" Content="A" Click="BTN_Click" />
+                <Button Grid.Row="1" Grid.Column="1" Name="BTN_B" Content="B" Click="BTN_Click" />
+                <Button Grid.Row="1" Grid.Column="2" Name="BTN_C" Content="C" Click="BTN_Click" />
+                <Button Grid.Row="1" Grid.Column="3" Name="BTN_D" Content="D" Click="BTN_Click"/>
+                <Button Grid.Row="2" Grid.Column="4" Name="BTN_E" Content="E" Click="BTN_Click" />
+                <Button Grid.Row="2" Grid.Column="5" Name="BTN_F" Content="F" Click="BTN_Click" />
+                <Button Grid.Row="2" Grid.Column="6" Name="BTN_G" Content="G" Click="BTN_Click" />
+                <Button Grid.Row="2" Grid.Column="7" Name="BTN_H" Content="H" Click="BTN_Click"/>
+                <Button Grid.Row="3" Grid.Column="8" Name="BTN_I" Content="I" Click="BTN_Click" />
+                <Button Grid.Row="3" Grid.Column="9" Name="BTN_J" Content="J" Click="BTN_Click" />
+            </Grid>
+        </Grid>
+        <Grid Grid.Row="3">
+            <Grid  Grid.Row="3" Grid.Column="3">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+                <Button Grid.Row="1" Grid.Column="0" Name="BTN_K" Content="K" Click="BTN_Click" />
+                <Button Grid.Row="1" Grid.Column="1" Name="BT1N_L" Content="L" Click="BTN_Click" />
+                <Button Grid.Row="1" Grid.Column="2" Name="BTN1_M" Content="M" Click="BTN_Click" />
+                <Button Grid.Row="1" Grid.Column="3" Name="BTN_N" Content="N" Click="BTN_Click"/>
+                <Button Grid.Row="2" Grid.Column="4" Name="BTN_O" Content="O" Click="BTN_Click" />
+                <Button Grid.Row="2" Grid.Column="5" Name="BTN1_P" Content="P" Click="BTN_Click" />
+                <Button Grid.Row="2" Grid.Column="6" Name="BTN1_Q" Content="Q" Click="BTN_Click" />
+                <Button Grid.Row="2" Grid.Column="7" Name="B1TN_R" Content="R" Click="BTN_Click"/>
+                <Button Grid.Row="3" Grid.Column="8" Name="BTN1_S" Content="S" Click="BTN_Click" />
+                <Button Grid.Row="3" Grid.Column="9" Name="BTN1_T" Content="T" Click="BTN_Click" />
+            </Grid>
+        </Grid>
+        <Grid Grid.Row="4">
+            <Grid  Grid.Row="4" Grid.Column="3">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+                <Button Grid.Row="1" Grid.Column="0" Name="B4TN_U" Content="U" Click="BTN_Click" />
+                <Button Grid.Row="1" Grid.Column="1" Name="B5T1N_V" Content="V" Click="BTN_Click" />
+                <Button Grid.Row="1" Grid.Column="2" Name="BT6N1_W" Content="W" Click="BTN_Click" />
+                <Button Grid.Row="1" Grid.Column="3" Name="B4TN_X" Content="X" Click="BTN_Click"/>
+                <Button Grid.Row="2" Grid.Column="4" Name="B4T9N_Y" Content="Y" Click="BTN_Click" />
+                <Button Grid.Row="2" Grid.Column="5" Name="B4TN51_Z" Content="Z" Click="BTN_Click" />
+            </Grid>
+        </Grid>
+        <!--***************************************** Zone image **********************************************-->
+        <Grid Grid.Column="0"  Name="grid_Image"></Grid>
+        <!--***************************************** End of Zone image **********************************************-->
+        <!--****************************************** Zone keypad ***************************************************-->
+        <Grid Grid.Column="1"  Name="grid_KeyPad">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+        </Grid>
+    </Grid>
+</Window>
