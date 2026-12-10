@@ -1,4 +1,3 @@
-
 <Window x:Class="Hangman.MainWindow"
         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
@@ -87,23 +86,9 @@
                 <TextBlock Text="Pendu" FontSize="36" FontWeight="Bold" HorizontalAlignment="Center" Margin="0,0,0,10"/>
                 <TextBlock Text="Choisis la difficulté" FontSize="16" HorizontalAlignment="Center" Margin="0,0,0,15"/>
                 <Button Content="Facile (7 vies, 40 s)" Tag="0" Click="Difficulte_Click" Height="40" Margin="0,0,0,8"/>
-                <Button Content="Moyen (7 vies, 30 s)" Tag="1" Click="Difficulte_Click" Height="40" Margin="0,0,0,8"/>
-                <Button Content="Difficile (7 vies, 15 s)" Tag="2" Click="Difficulte_Click" Height="40"/>
+                <Button Content="Moyen (6 vies, 30 s)" Tag="1" Click="Difficulte_Click" Height="40" Margin="0,0,0,8"/>
+                <Button Content="Difficile (5 vies, 15 s)" Tag="2" Click="Difficulte_Click" Height="40"/>
             </StackPanel>
         </Grid>
-
-        <ComboBox x:Name="DifficulteComboBox"
-                  Width="110"
-                  MinHeight="24"
-                  ToolTip="Choisir la difficulté"
-                  SelectedIndex="0"
-                  SelectionChanged="Difficulte_SelectionChanged"
-                  VerticalAlignment="Top"
-                  HorizontalAlignment="Right"
-                  Margin="0,10,15,0">
-            <ComboBoxItem Content="Facile - 40 s" />
-            <ComboBoxItem Content="Moyen - 30 s" />
-            <ComboBoxItem Content="Difficile - 15 s" />
-        </ComboBox>
     </Grid>
 </Window>
